@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Shiva.
 
-<!--
-**Shiva1504/Shiva1504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work as a Technical & Development Lead at Sportiff India. I'm based in Pune and work remote. Most of my work is in Laravel, Next.js and TypeScript. At work I build ERP and e-commerce systems, and outside work I build my own small products.
 
-Here are some ideas to get you started:
+I also run Dark Matter India on YouTube and Instagram. I post short videos on database and backend concepts. The series is called DB Design, Junior to Senior.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Some of my projects:
+
+[INR Trading Game](https://github.com/Shiva1504/Trading-Game): a simulated trading game for India. It uses game money only, no real deposits or prizes. Built with Next.js and Supabase/Postgres. Every money change happens inside one database transaction.
+
+[CollegeFind](https://github.com/Shiva1504/college-discovery-platform): search, compare and save colleges side by side. Built with Next.js, Prisma, PostgreSQL and NextAuth.
+
+[Laravel React Stripe SaaS](https://github.com/Shiva1504/Laravel-React-Stripe-SaaS): a SaaS starter with Laravel and React. Stripe payments in INR and a credits system.
+
+[TalentGraph](https://github.com/Shiva1504/talentgraph-golang): who knows what, and how people connect through shared work. Go REST API on a CognoDB graph database, React frontend.
+
+[Cosmic Birthday](https://github.com/Shiva1504/Cosmic_Brithday): enter your date, time and place of birth and see the Sun, Earth and Moon configuration at that moment. Built with Next.js, Three.js and astronomy-engine.
+
+Stack: Laravel, PHP, Next.js, React, TypeScript, Go, PostgreSQL, MySQL, Docker
+
+Portfolio: [dsn7.in](https://dsn7.in)
+LinkedIn: [linkedin.com/in/dasarisambasivanaidu](https://www.linkedin.com/in/dasarisambasivanaidu)
+Dark Matter India: [YouTube](https://www.youtube.com/@darkmatterindia2025) and [Instagram](https://www.instagram.com/darkmatterindia2025)
