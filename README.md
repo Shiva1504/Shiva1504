@@ -12,7 +12,7 @@ Some of my projects:
 
 [Laravel React Stripe SaaS](https://github.com/Shiva1504/Laravel-React-Stripe-SaaS): a SaaS starter with Laravel and React. Stripe payments in INR and a credits system.
 
-[TalentGraph](https://github.com/Shiva1504/talentgraph-golang): who knows what, and how people connect through shared work. Go REST API on a CognoDB graph database, React frontend.
+[Gaskhata](https://github.com/Shiva1504/gaskhata): an LPG gas ERP for a small cylinder business. Orders, deposits, stock and price history, with admin and employee roles. Built with Laravel, Filament and MySQL.
 
 [Cosmic Birthday](https://github.com/Shiva1504/Cosmic_Brithday): enter your date, time and place of birth and see the Sun, Earth and Moon configuration at that moment. Built with Next.js, Three.js and astronomy-engine.
 
